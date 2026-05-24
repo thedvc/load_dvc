@@ -8,6 +8,5 @@ getgenv().imports = function(dvcobjf)
 	getgenv().thedvcurl = getgenv().thedvcurl .. dvcobjf .. ".luau"
 	local code = game:HttpGet(thedvcurl .. "?t=" .. tostring(os.time()))
 	loadstring(code)()
-	print(code.StatusCode)
 end
 
